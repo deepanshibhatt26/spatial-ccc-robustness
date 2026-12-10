@@ -1,9 +1,8 @@
-# Does AI-based multi-omics fusion make brain cell–cell communication maps robust to missing data?
+# AI Multi-omics Fusion and Robustness of Brain Communication Maps
 
 Code, settings and results for the paper:
 
-> D. Bhatt and Y. Hasija, "Does AI-Based Multi-omics Fusion Make Brain Cell–Cell Communication Maps
-> Robust to Missing Data? A Study in Healthy and Demyelinated Brain."
+> D. Bhatt and Y. Hasija, "AI Multi-omics Fusion and Robustness of Brain Communication Maps."
 > Department of Biotechnology, Delhi Technological University, New Delhi, India.
 
 ## What this study does
