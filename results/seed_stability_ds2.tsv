@@ -1,0 +1,10 @@
+section	seed_a	seed_b	domain_ARI	knn15_overlap	rna_vs_fused_knn15_overlap	same_seed_rerun_identical
+LPC5S1	2022	7	0.682	0.309	0.046	True
+LPC5S1	2022	42	0.734	0.327	0.046	True
+LPC5S1	7	42	0.692	0.32	0.046	True
+LPC5S2	2022	7	0.701	0.34	0.041	True
+LPC5S2	2022	42	0.717	0.338	0.041	True
+LPC5S2	7	42	0.705	0.336	0.041	True
+P21S1	2022	7	0.676	0.314	0.052	True
+P21S1	2022	42	0.684	0.329	0.052	True
+P21S1	7	42	0.683	0.327	0.052	True

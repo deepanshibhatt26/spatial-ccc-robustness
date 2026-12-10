@@ -1,0 +1,117 @@
+ study reference          metric         comparison  n_units  mean_diff  better_units   wilcoxon_p
+     1      SELF spearman_global    FUSED - SPA_KNN       36     0.0084            23 3.301490e-03
+     1      SELF   jaccard_top25    FUSED - SPA_KNN       36     0.0039            14 8.663166e-01
+     1      SELF    local_r_mean    FUSED - SPA_KNN       36    -0.1814             0 2.910383e-11
+     1      SELF spearman_global ATAC_SPA - SPA_KNN       36     0.0109            36 2.910383e-11
+     1      SELF   jaccard_top25 ATAC_SPA - SPA_KNN       36     0.0433            20 2.593517e-03
+     1      SELF    local_r_mean ATAC_SPA - SPA_KNN       36     0.0177            36 2.910383e-11
+     1      SELF spearman_global   ATAC_SPA - FUSED       36     0.0025            27 2.954156e-02
+     1      SELF   jaccard_top25   ATAC_SPA - FUSED       36     0.0394            19 5.986094e-02
+     1      SELF    local_r_mean   ATAC_SPA - FUSED       36     0.1991            36 2.910383e-11
+     1   RAWFULL spearman_global    FUSED - SPA_KNN       36    -0.0261             2 1.254375e-07
+     1   RAWFULL   jaccard_top25    FUSED - SPA_KNN       36    -0.0817             4 6.809051e-05
+     1   RAWFULL    local_r_mean    FUSED - SPA_KNN       36    -0.0338             1 5.820766e-11
+     1   RAWFULL spearman_global ATAC_SPA - SPA_KNN       36    -0.0051            12 4.354625e-03
+     1   RAWFULL   jaccard_top25 ATAC_SPA - SPA_KNN       36    -0.0033            13 6.467596e-01
+     1   RAWFULL    local_r_mean ATAC_SPA - SPA_KNN       36    -0.0224             0 2.910383e-11
+     1   RAWFULL spearman_global   ATAC_SPA - FUSED       36     0.0209            34 6.024493e-09
+     1   RAWFULL   jaccard_top25   ATAC_SPA - FUSED       36     0.0783            25 1.365635e-05
+     1   RAWFULL    local_r_mean   ATAC_SPA - FUSED       36     0.0114            27 1.094767e-05
+     2      SELF spearman_global    FUSED - SPA_KNN       27     0.0074            16 1.225337e-01
+     2      SELF   jaccard_top25    FUSED - SPA_KNN       27    -0.0104            11 5.261084e-01
+     2      SELF    local_r_mean    FUSED - SPA_KNN       27    -0.2135             0 1.490116e-08
+     2      SELF spearman_global ATAC_SPA - SPA_KNN       27     0.0107            27 1.490116e-08
+     2      SELF   jaccard_top25 ATAC_SPA - SPA_KNN       27     0.0153            13 3.494362e-01
+     2      SELF    local_r_mean ATAC_SPA - SPA_KNN       27     0.0158            27 1.490116e-08
+     2      SELF spearman_global   ATAC_SPA - FUSED       27     0.0032            19 1.414059e-01
+     2      SELF   jaccard_top25   ATAC_SPA - FUSED       27     0.0257            14 3.981119e-01
+     2      SELF    local_r_mean   ATAC_SPA - FUSED       27     0.2293            27 1.490116e-08
+     2   RAWFULL spearman_global    FUSED - SPA_KNN       27    -0.0251             0 1.490116e-08
+     2   RAWFULL   jaccard_top25    FUSED - SPA_KNN       27    -0.0155            12 3.824254e-01
+     2   RAWFULL    local_r_mean    FUSED - SPA_KNN       27    -0.0412             0 1.490116e-08
+     2   RAWFULL spearman_global ATAC_SPA - SPA_KNN       27    -0.0132             2 1.639128e-06
+     2   RAWFULL   jaccard_top25 ATAC_SPA - SPA_KNN       27    -0.0012             7 7.526654e-01
+     2   RAWFULL    local_r_mean ATAC_SPA - SPA_KNN       27    -0.0277             0 1.490116e-08
+     2   RAWFULL spearman_global   ATAC_SPA - FUSED       27     0.0119            20 5.984902e-04
+     2   RAWFULL   jaccard_top25   ATAC_SPA - FUSED       27     0.0143            12 5.213667e-01
+     2   RAWFULL    local_r_mean   ATAC_SPA - FUSED       27     0.0135            27 1.490116e-08
+           spearman_global  jaccard_top25  local_r_mean
+condition                                              
+RAW                  0.911          0.696         0.684
+RNA_KNN              0.856          0.587         0.349
+SPA_KNN              0.934          0.710         0.739
+ATAC_KNN             0.945          0.760         0.728
+FUSED                0.942          0.707         0.543
+ATAC_SPA             0.944          0.741         0.755
+
+reference          metric          comparison  n_units  mean_diff  focal_better_units   wilcoxon_p
+     SELF spearman_global         FUSED - RAW       63     0.0302                  55 2.017134e-10
+     SELF spearman_global     FUSED - RNA_KNN       63     0.0854                  63 5.168395e-12
+     SELF spearman_global     FUSED - SPA_KNN       63     0.0080                  39 1.292369e-03
+     SELF spearman_global    FUSED - ATAC_KNN       63    -0.0033                  20 3.381320e-02
+     SELF spearman_global    FUSED - ATAC_SPA       63    -0.0028                  17 9.281177e-03
+     SELF   jaccard_top25         FUSED - RAW       63     0.0113                  32 4.665273e-01
+     SELF   jaccard_top25     FUSED - RNA_KNN       63     0.1206                  49 1.708252e-08
+     SELF   jaccard_top25     FUSED - SPA_KNN       63    -0.0022                  25 8.266424e-01
+     SELF   jaccard_top25    FUSED - ATAC_KNN       63    -0.0522                  17 8.830440e-04
+     SELF   jaccard_top25    FUSED - ATAC_SPA       63    -0.0335                  17 4.299069e-02
+     SELF    local_r_mean         FUSED - RAW       63    -0.1410                   6 1.781744e-11
+     SELF    local_r_mean     FUSED - RNA_KNN       63     0.1948                  63 5.168395e-12
+     SELF    local_r_mean     FUSED - SPA_KNN       63    -0.1951                   0 5.168395e-12
+     SELF    local_r_mean    FUSED - ATAC_KNN       63    -0.1845                   0 5.168395e-12
+     SELF    local_r_mean    FUSED - ATAC_SPA       63    -0.2120                   0 5.168395e-12
+     SELF spearman_global      ATAC_SPA - RAW       63     0.0331                  63 5.168395e-12
+     SELF spearman_global  ATAC_SPA - RNA_KNN       63     0.0882                  63 5.168395e-12
+     SELF spearman_global  ATAC_SPA - SPA_KNN       63     0.0108                  63 5.168395e-12
+     SELF spearman_global ATAC_SPA - ATAC_KNN       63    -0.0005                  30 5.745381e-01
+     SELF spearman_global    ATAC_SPA - FUSED       63     0.0028                  46 9.281177e-03
+     SELF   jaccard_top25      ATAC_SPA - RAW       63     0.0448                  35 1.405656e-03
+     SELF   jaccard_top25  ATAC_SPA - RNA_KNN       63     0.1541                  54 1.913005e-10
+     SELF   jaccard_top25  ATAC_SPA - SPA_KNN       63     0.0313                  33 4.152168e-03
+     SELF   jaccard_top25 ATAC_SPA - ATAC_KNN       63    -0.0186                  17 9.592086e-02
+     SELF   jaccard_top25    ATAC_SPA - FUSED       63     0.0335                  33 4.299069e-02
+     SELF    local_r_mean      ATAC_SPA - RAW       63     0.0711                  63 5.168395e-12
+     SELF    local_r_mean  ATAC_SPA - RNA_KNN       63     0.4069                  63 5.168395e-12
+     SELF    local_r_mean  ATAC_SPA - SPA_KNN       63     0.0169                  63 5.168395e-12
+     SELF    local_r_mean ATAC_SPA - ATAC_KNN       63     0.0275                  53 2.017134e-10
+     SELF    local_r_mean    ATAC_SPA - FUSED       63     0.2120                  63 5.168395e-12
+  RAWFULL spearman_global         FUSED - RAW       63    -0.0401                  12 1.768848e-09
+  RAWFULL spearman_global     FUSED - RNA_KNN       63     0.0854                  63 5.168395e-12
+  RAWFULL spearman_global     FUSED - SPA_KNN       63    -0.0257                   2 1.075946e-10
+  RAWFULL spearman_global    FUSED - ATAC_KNN       63     0.1072                  63 5.168395e-12
+  RAWFULL spearman_global    FUSED - ATAC_SPA       63    -0.0171                   9 1.061490e-09
+  RAWFULL   jaccard_top25         FUSED - RAW       63    -0.1016                   8 2.327186e-08
+  RAWFULL   jaccard_top25     FUSED - RNA_KNN       63     0.0840                  48 4.425552e-09
+  RAWFULL   jaccard_top25     FUSED - SPA_KNN       63    -0.0533                  16 9.847435e-05
+  RAWFULL   jaccard_top25    FUSED - ATAC_KNN       63     0.1446                  61 1.089929e-11
+  RAWFULL   jaccard_top25    FUSED - ATAC_SPA       63    -0.0509                  15 7.592990e-05
+  RAWFULL    local_r_mean         FUSED - RAW       63    -0.3722                   0 5.168395e-12
+  RAWFULL    local_r_mean     FUSED - RNA_KNN       63     0.0718                  63 5.168395e-12
+  RAWFULL    local_r_mean     FUSED - SPA_KNN       63    -0.0370                   1 5.423479e-12
+  RAWFULL    local_r_mean    FUSED - ATAC_KNN       63     0.1389                  63 5.168395e-12
+  RAWFULL    local_r_mean    FUSED - ATAC_SPA       63    -0.0123                   9 7.206194e-10
+  RAWFULL spearman_global      ATAC_SPA - RAW       63    -0.0230                  18 1.766668e-05
+  RAWFULL spearman_global  ATAC_SPA - RNA_KNN       63     0.1025                  63 5.168395e-12
+  RAWFULL spearman_global  ATAC_SPA - SPA_KNN       63    -0.0086                  14 3.390304e-07
+  RAWFULL spearman_global ATAC_SPA - ATAC_KNN       63     0.1243                  63 5.168395e-12
+  RAWFULL spearman_global    ATAC_SPA - FUSED       63     0.0171                  54 1.061490e-09
+  RAWFULL   jaccard_top25      ATAC_SPA - RAW       63    -0.0507                  21 6.597191e-03
+  RAWFULL   jaccard_top25  ATAC_SPA - RNA_KNN       63     0.1349                  52 3.736178e-10
+  RAWFULL   jaccard_top25  ATAC_SPA - SPA_KNN       63    -0.0024                  20 6.000548e-01
+  RAWFULL   jaccard_top25 ATAC_SPA - ATAC_KNN       63     0.1955                  59 1.798600e-11
+  RAWFULL   jaccard_top25    ATAC_SPA - FUSED       63     0.0509                  37 7.592990e-05
+  RAWFULL    local_r_mean      ATAC_SPA - RAW       63    -0.3599                   0 5.168395e-12
+  RAWFULL    local_r_mean  ATAC_SPA - RNA_KNN       63     0.0841                  63 5.168395e-12
+  RAWFULL    local_r_mean  ATAC_SPA - SPA_KNN       63    -0.0247                   0 5.168395e-12
+  RAWFULL    local_r_mean ATAC_SPA - ATAC_KNN       63     0.1513                  63 5.168395e-12
+  RAWFULL    local_r_mean    ATAC_SPA - FUSED       63     0.0123                  54 7.206194e-10
+
+Unperturbed: each condition vs RAW full data / FUSED seed-vs-seed
+                     spearman_global  jaccard_top25  local_r_mean
+condition reference                                              
+ATAC_KNN  RAWFULL              0.787          0.444         0.185
+ATAC_SPA  RAWFULL              0.917          0.662         0.365
+FUSED     OTHERSEED            0.978          0.780         0.586
+          RAWFULL              0.899          0.623         0.341
+RNA_KNN   RAWFULL              0.826          0.547         0.260
+SPA_KNN   RAWFULL              0.938          0.681         0.395

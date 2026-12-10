@@ -1,0 +1,13 @@
+section	seed_a	seed_b	domain_ARI	knn15_overlap	rna_vs_fused_knn15_overlap	same_seed_rerun_identical
+M1	2022	7	0.617	0.418	0.074	True
+M1	2022	42	0.695	0.441	0.074	True
+M1	7	42	0.618	0.436	0.074	True
+REP	2022	7	0.796	0.464	0.119	True
+REP	2022	42	0.736	0.471	0.119	True
+REP	7	42	0.735	0.485	0.119	True
+M2	2022	7	0.7	0.384	0.018	True
+M2	2022	42	0.737	0.387	0.018	True
+M2	7	42	0.7	0.394	0.018	True
+HUM	2022	7	0.454	0.325	0.098	True
+HUM	2022	42	0.533	0.374	0.098	True
+HUM	7	42	0.543	0.345	0.098	True

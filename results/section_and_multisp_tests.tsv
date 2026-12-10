@@ -1,0 +1,55 @@
+scope	reference	comparison	metric	units	mean_diff	a_better	ties	p_units	sections	a_better_sections	p_sections
+all 7 sections	SELF	FUSED - RAW	spearman_global	63	0.0302	55	0	2.017e-10	7	7	0.01562
+all 7 sections	SELF	FUSED - RAW	jaccard_top25	63	0.0113	32	5	0.4665	7	3	0.8125
+all 7 sections	SELF	FUSED - RAW	local_r_mean	63	-0.141	6	0	1.782e-11	7	0	0.01562
+all 7 sections	SELF	FUSED - SPA_KNN	spearman_global	63	0.008	39	0	0.001292	7	6	0.03125
+all 7 sections	SELF	FUSED - SPA_KNN	jaccard_top25	63	-0.0022	25	14	0.8266	7	2	0.6875
+all 7 sections	SELF	FUSED - SPA_KNN	local_r_mean	63	-0.1951	0	0	5.168e-12	7	0	0.01562
+all 7 sections	SELF	ATAC_SPA - SPA_KNN	spearman_global	63	0.0108	63	0	5.168e-12	7	7	0.01562
+all 7 sections	SELF	ATAC_SPA - SPA_KNN	jaccard_top25	63	0.0313	33	17	0.004152	7	6	0.03125
+all 7 sections	SELF	ATAC_SPA - SPA_KNN	local_r_mean	63	0.0169	63	0	5.168e-12	7	7	0.01562
+all 7 sections	SELF	ATAC_SPA - FUSED	spearman_global	63	0.0028	46	0	0.009281	7	5	0.2188
+all 7 sections	SELF	ATAC_SPA - FUSED	jaccard_top25	63	0.0335	33	13	0.04299	7	5	0.1094
+all 7 sections	SELF	ATAC_SPA - FUSED	local_r_mean	63	0.212	63	0	5.168e-12	7	7	0.01562
+all 7 sections	RAWFULL	FUSED - RAW	spearman_global	63	-0.0401	12	0	1.769e-09	7	0	0.01562
+all 7 sections	RAWFULL	FUSED - RAW	jaccard_top25	63	-0.1016	8	7	2.327e-08	7	0	0.01562
+all 7 sections	RAWFULL	FUSED - RAW	local_r_mean	63	-0.3722	0	0	5.168e-12	7	0	0.01562
+all 7 sections	RAWFULL	FUSED - SPA_KNN	spearman_global	63	-0.0257	2	0	1.076e-10	7	0	0.01562
+all 7 sections	RAWFULL	FUSED - SPA_KNN	jaccard_top25	63	-0.0533	16	10	9.847e-05	7	1	0.07812
+all 7 sections	RAWFULL	FUSED - SPA_KNN	local_r_mean	63	-0.037	1	0	5.423e-12	7	0	0.01562
+all 7 sections	RAWFULL	ATAC_SPA - SPA_KNN	spearman_global	63	-0.0086	14	0	3.39e-07	7	1	0.03125
+all 7 sections	RAWFULL	ATAC_SPA - SPA_KNN	jaccard_top25	63	-0.0024	20	24	0.6001	7	2	0.6875
+all 7 sections	RAWFULL	ATAC_SPA - SPA_KNN	local_r_mean	63	-0.0247	0	0	5.168e-12	7	0	0.01562
+all 7 sections	RAWFULL	ATAC_SPA - FUSED	spearman_global	63	0.0171	54	0	1.061e-09	7	7	0.01562
+all 7 sections	RAWFULL	ATAC_SPA - FUSED	jaccard_top25	63	0.0509	37	11	7.593e-05	7	5	0.1094
+all 7 sections	RAWFULL	ATAC_SPA - FUSED	local_r_mean	63	0.0123	54	0	7.206e-10	7	6	0.03125
+study 1	SELF	FUSED - SPA_KNN	spearman_global	36	0.0084	23	0	0.003301	4	4	0.125
+study 1	SELF	FUSED - SPA_KNN	jaccard_top25	36	0.0039	14	9	0.8663	4	1	0.875
+study 1	SELF	FUSED - SPA_KNN	local_r_mean	36	-0.1814	0	0	2.91e-11	4	0	0.125
+study 1	SELF	ATAC_SPA - SPA_KNN	spearman_global	36	0.0109	36	0	2.91e-11	4	4	0.125
+study 1	SELF	ATAC_SPA - SPA_KNN	jaccard_top25	36	0.0433	20	10	0.002594	4	4	0.125
+study 1	SELF	ATAC_SPA - SPA_KNN	local_r_mean	36	0.0177	36	0	2.91e-11	4	4	0.125
+study 2	SELF	FUSED - SPA_KNN	spearman_global	27	0.0074	16	0	0.1225	3	2	0.5
+study 2	SELF	FUSED - SPA_KNN	jaccard_top25	27	-0.0104	11	5	0.5261	3	1	0.75
+study 2	SELF	FUSED - SPA_KNN	local_r_mean	27	-0.2135	0	0	1.49e-08	3	0	0.25
+study 2	SELF	ATAC_SPA - SPA_KNN	spearman_global	27	0.0107	27	0	1.49e-08	3	3	0.25
+study 2	SELF	ATAC_SPA - SPA_KNN	jaccard_top25	27	0.0153	13	7	0.3494	3	2	0.5
+study 2	SELF	ATAC_SPA - SPA_KNN	local_r_mean	27	0.0158	27	0	1.49e-08	3	3	0.25
+MultiSP (2 sections)	SELF	MSP_FUSED - SPA_KNN	spearman_global	18	0.0185	18	0	7.629e-06	2	2	
+MultiSP (2 sections)	SELF	MSP_FUSED - SPA_KNN	jaccard_top25	18	-0.0147	6	4	0.4896	2	0	
+MultiSP (2 sections)	SELF	MSP_FUSED - SPA_KNN	local_r_mean	18	-0.1238	0	0	7.629e-06	2	0	
+MultiSP (2 sections)	SELF	ATAC_SPA - MSP_FUSED	spearman_global	18	-0.0061	6	0	0.07368	2	0	
+MultiSP (2 sections)	SELF	ATAC_SPA - MSP_FUSED	jaccard_top25	18	0.0872	13	5	0.001459	2	2	
+MultiSP (2 sections)	SELF	ATAC_SPA - MSP_FUSED	local_r_mean	18	0.1435	18	0	7.629e-06	2	2	
+MultiSP (2 sections)	SELF	MSP_FUSED - FUSED	spearman_global	18	0.0093	14	0	0.001045	2	2	
+MultiSP (2 sections)	SELF	MSP_FUSED - FUSED	jaccard_top25	18	-0.0109	9	0	0.6469	2	0	
+MultiSP (2 sections)	SELF	MSP_FUSED - FUSED	local_r_mean	18	0.057	18	0	7.629e-06	2	2	
+MultiSP (2 sections)	RAWFULL	MSP_FUSED - SPA_KNN	spearman_global	18	-0.0325	2	0	0.0004196	2	0	
+MultiSP (2 sections)	RAWFULL	MSP_FUSED - SPA_KNN	jaccard_top25	18	-0.1124	0	4	0.0009674	2	0	
+MultiSP (2 sections)	RAWFULL	MSP_FUSED - SPA_KNN	local_r_mean	18	-0.0546	0	0	7.629e-06	2	0	
+MultiSP (2 sections)	RAWFULL	ATAC_SPA - MSP_FUSED	spearman_global	18	0.0256	17	0	0.0003281	2	2	
+MultiSP (2 sections)	RAWFULL	ATAC_SPA - MSP_FUSED	jaccard_top25	18	0.1142	16	1	0.001075	2	2	
+MultiSP (2 sections)	RAWFULL	ATAC_SPA - MSP_FUSED	local_r_mean	18	0.0319	18	0	7.629e-06	2	2	
+MultiSP (2 sections)	RAWFULL	MSP_FUSED - FUSED	spearman_global	18	-0.0043	8	0	0.3465	2	1	
+MultiSP (2 sections)	RAWFULL	MSP_FUSED - FUSED	jaccard_top25	18	-0.0284	4	4	0.116	2	0	
+MultiSP (2 sections)	RAWFULL	MSP_FUSED - FUSED	local_r_mean	18	-0.0154	0	0	7.629e-06	2	0	

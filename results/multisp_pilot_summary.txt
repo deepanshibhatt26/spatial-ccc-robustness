@@ -1,0 +1,35 @@
+MultiSP pilot (MouseBrain_20um, MouseBrain_20um_repATAC; 18 units)
+                     spearman_global  jaccard_top25  local_r_mean
+reference condition                                              
+RAWFULL   ATAC_SPA             0.874          0.652         0.330
+          FUSED                0.853          0.566         0.313
+          MSP_FUSED            0.848          0.538         0.298
+          RAW                  0.902          0.641         0.694
+          SPA_KNN              0.881          0.650         0.352
+SELF      ATAC_SPA             0.937          0.723         0.768
+          FUSED                0.934          0.646         0.567
+          MSP_FUSED            0.943          0.636         0.624
+          RAW                  0.902          0.641         0.694
+          SPA_KNN              0.924          0.650         0.748
+SELF spearman_global MSP_FUSED-SPA_KNN 0.0185 18/18 p=7.6e-06
+SELF jaccard_top25 MSP_FUSED-SPA_KNN -0.0147 6/18 p=0.49
+SELF local_r_mean MSP_FUSED-SPA_KNN -0.1238 0/18 p=7.6e-06
+SELF spearman_global MSP_FUSED-FUSED 0.0093 14/18 p=0.001
+SELF jaccard_top25 MSP_FUSED-FUSED -0.0109 9/18 p=0.65
+SELF local_r_mean MSP_FUSED-FUSED 0.057 18/18 p=7.6e-06
+SELF spearman_global ATAC_SPA-MSP_FUSED -0.0061 6/18 p=0.074
+SELF jaccard_top25 ATAC_SPA-MSP_FUSED 0.0872 13/18 p=0.0015
+SELF local_r_mean ATAC_SPA-MSP_FUSED 0.1435 18/18 p=7.6e-06
+RAWFULL spearman_global MSP_FUSED-SPA_KNN -0.0325 2/18 p=0.00042
+RAWFULL jaccard_top25 MSP_FUSED-SPA_KNN -0.1124 0/18 p=0.00097
+RAWFULL local_r_mean MSP_FUSED-SPA_KNN -0.0546 0/18 p=7.6e-06
+RAWFULL spearman_global MSP_FUSED-FUSED -0.0043 8/18 p=0.35
+RAWFULL jaccard_top25 MSP_FUSED-FUSED -0.0284 4/18 p=0.12
+RAWFULL local_r_mean MSP_FUSED-FUSED -0.0154 0/18 p=7.6e-06
+RAWFULL spearman_global ATAC_SPA-MSP_FUSED 0.0256 17/18 p=0.00033
+RAWFULL jaccard_top25 ATAC_SPA-MSP_FUSED 0.1142 16/18 p=0.0011
+RAWFULL local_r_mean ATAC_SPA-MSP_FUSED 0.0319 18/18 p=7.6e-06
+           spearman_global  jaccard_top25  local_r_mean
+reference                                              
+OTHERSEED            0.982          0.789         0.613
+RAWFULL              0.882          0.598         0.331
