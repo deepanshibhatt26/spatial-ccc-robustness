@@ -1,0 +1,9 @@
+raw/
+raw2/
+ref/
+processed/
+__pycache__/
+*.h5ad
+*.npy
+*.npz
+logs/
